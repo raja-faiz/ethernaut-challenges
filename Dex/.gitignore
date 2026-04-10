@@ -1,0 +1,13 @@
+# Env
+.env
+
+# Foundry deps
+lib/forge-std/*
+!lib/forge-std/.gitkeep
+
+# Build artifacts
+out/
+cache/
+
+# Other deps
+lib/openzeppelin-contracts/
